@@ -10,5 +10,3 @@ El proyecto consistirá en una pieza periodística que acompañe un set de datos
 En Madrid, por ejemplo, sólo ahora se está implantando el contenedor de basura orgánica. El procesado del famoso cubo resto - donde tiramos aquello que no sabemos dónde clasificar - es muy ineficiente, genera un coste extra al procesarlo y un notable impacto ambiental si se incinera.
 
 Creo que una presentación atractiva de los datos recopilados en los informes, acompañados por una pieza periodística con fuentes expertas que ayuden a interpretar la gestión de residuos podría constituir un proyecto interesante para aprender y a la vez útil para dar visibilidad a esta cuestión relacionada con la sostenibilidad de nuestro entorno.
-
-[Proyecto seleccionado](https://www.medialab-prado.es/proyectos/madrid-suspende-en-reciclaje) dentro del [Taller de periodismo de datos 2018](https://www.medialab-prado.es/proyectos/madrid-suspende-en-reciclaje): Los ODS relacionados con Medio Ambiente en Madrid
